@@ -82,5 +82,5 @@ const players=[
 ["DEKU","SUPPORT","Tulang punggung tim di setiap rotasi.",false]];
 const icons={'BOMBER':'✸','RUSHER':'⚔','SNIPER':'◎','SUPPORT':'✚'};
 document.getElementById('players').innerHTML=players.map(p=>
-`<article class="pcard">${['RAVEN','ARFNLM','DEKU','HARUN','VENT','SAKJI'].includes(p[0])?`<img src="player-${p[0].toLowerCase()}.jpg" alt="${p[0]}">`:'<div class="ph">♠</div>'}<div class="roles"><span>${icons[p[1]]||'♠'}</span><b>${p[1]}${p[3]?' · FOUNDER/CEO':''}</b><span>${icons[p[1]]||'♠'}</span></div><div class="name">${p[0]}</div></article>`).join('');
+`<article class="pcard">${['RAVEN','ARFNLM','DEKU','HARUN','VENT','SAKJI','PUTRA'].includes(p[0])?`<img src="player-${p[0].toLowerCase()}.jpg" alt="${p[0]}">`:'<div class="ph">♠</div>'}<div class="roles"><span>${icons[p[1]]||'♠'}</span><b>${p[1]}${p[3]?' · FOUNDER/CEO':''}</b><span>${icons[p[1]]||'♠'}</span></div><div class="name">${p[0]}</div></article>`).join('');
 </script></body></html>
